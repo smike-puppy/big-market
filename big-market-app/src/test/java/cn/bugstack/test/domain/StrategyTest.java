@@ -62,7 +62,7 @@ public class StrategyTest {
 
     @Test
     public void test_map() {
-        RMap<Integer, Integer> map = redisService.getMap("strategy_id_100001");
+        RMap<Integer, Integer> map = redisService.getMap("big_market_practice_strategy_id_100001");
         map.put(1, 101);
         map.put(2, 101);
         map.put(3, 101);
@@ -74,7 +74,7 @@ public class StrategyTest {
         map.put(9, 104);
         map.put(10, 105);
 
-        log.info("测试结果：{}", redisService.getMap("strategy_id_100001").get(1));
+        log.info("测试结果：{}", redisService.getMap("big_market_practice_strategy_id_100001").get(1));
     }
 
     @Test
