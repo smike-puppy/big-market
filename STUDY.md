@@ -33,12 +33,12 @@
 - 可重复导入的练习脚本：`docs/dev-ops/environment/mysql/sql/big_market_practice.sql`。
   原始教程 SQL 仍以 `big_market` 为目标，切勿用它初始化练习库。
 - `PracticeStrategyIntegrationTest` 检查数据库名、四个 Redis 奖池的装配表、
-  4000/5000/6000 档奖品范围以及实际抽奖结果。已在本机 Java 10 上通过。
+  4000/5000/6000 档奖品范围以及实际抽奖结果。已在本机 JDK 17 上通过。
 
 本机 IDEA 的 Project SDK、Maven importer/runner 和该测试的 JRE 都选
-`E:\internWork\env\openjdk-10.0.2_windows-x64_bin\jdk-10.0.2`。
+`D:\partship\ZhongZhou\SoftWare\jdk17`。
 当前项目使用 Lombok 1.18.26，拿 JDK 21 编译会出现 `JCImport.qualid` 错误。
-项目编译目标仍是 Java 8；JDK 10 是当前环境中已经验证可运行的编译器。
+项目编译目标仍是 Java 8；JDK 17 是当前环境中已经验证可运行的编译器。
 
 本机 Maven 全局配置的 Aliyun 镜像与已缓存依赖的 `central` 仓库标识不一致；
 可在本项目根目录用 `maven-settings.xml` 避开这个镜像并编译包括测试在内的源码：
