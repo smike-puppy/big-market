@@ -57,3 +57,17 @@ Surefire 2.22.2 所需的 `surefire-junit-platform`。本机离线时我通过 M
 
 当前代码是第四节完成后的状态。学习下一节时，先从这个版本创建新的分支，
 按教程自己修改并提交；需要回看第四节起点时，再与本目录的基线提交比较。
+
+## 当前进度：抽奖前置规则过滤
+
+对应教程分支 `240106-xfg-raffle-rule-before`，原始提交 `49e0472ac3bb607440d398f2fe764869ab92b91d`。源码按教程合入，练习项目的数据库 `big_market_practice` 和 Redis 前缀继续保持隔离。
+
+建议依次阅读：
+
+1. `big-market-domain/src/main/java/cn/bugstack/domain/strategy/service/raffle/AbstractRaffleStrategy.java`：抽奖总流程。
+2. `big-market-domain/src/main/java/cn/bugstack/domain/strategy/service/raffle/DefaultRaffleStrategy.java`：黑名单优先及规则遍历。
+3. `big-market-domain/src/main/java/cn/bugstack/domain/strategy/service/rule/factory/DefaultLogicFactory.java`：过滤器映射。
+4. `big-market-domain/src/main/java/cn/bugstack/domain/strategy/service/rule/impl/`：黑名单与权重规则。
+5. `big-market-app/src/test/java/cn/bugstack/test/domain/RaffleStrategyTest.java`：本节两个演示测试。
+
+练习库新增奖品 ID `100`，并将 `rule_blacklist` 设置为 `100:user001,user002,user003`；可重建练习库的 SQL 快照已同步更新。JDK 17 下源码编译通过；先运行 `PracticeStrategyIntegrationTest` 装配奖池，再运行 `RaffleStrategyTest`，共通过 3 个测试。教程代码目前把用户积分临时写在 `RuleWeightLogicFilter.userScore`，并按升序选第一个满足门槛的值；这意味着高于 5000 分仍可能落到 4000 档，学习时请注意。
