@@ -1,0 +1,243 @@
+26-12-22.19:43:00.401 [main            ] INFO  StrategyTest           - Starting StrategyTest using Java 17.0.18 on DESKTOP-LKMDP0N with PID 37916 (started by HP in C:\Users\HP\Documents\Codex\2026-12-06\new-chat-2\big_market_practice\big-market-app)
+26-12-22.19:43:00.403 [main            ] INFO  StrategyTest           - The following 1 profile is active: "dev"
+26-12-22.19:43:01.994 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+26-12-22.19:43:01.998 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+26-12-22.19:43:02.054 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 31 ms. Found 0 Redis repository interfaces.
+26-12-22.19:43:04.148 [main            ] INFO  Version                - Redisson 3.23.4
+26-12-22.19:43:04.940 [redisson-netty-2-4] INFO  MasterPubSubConnectionPool - 1 connections initialized for 127.0.0.1/127.0.0.1:16379
+26-12-22.19:43:04.976 [redisson-netty-2-13] INFO  MasterConnectionPool   - 5 connections initialized for 127.0.0.1/127.0.0.1:16379
+26-12-22.19:43:08.147 [main            ] INFO  EndpointLinksResolver  - Exposing 1 endpoint(s) beneath base path '/actuator'
+26-12-22.19:43:08.270 [main            ] INFO  StrategyTest           - Started StrategyTest in 8.575 seconds (JVM running for 9.899)
+26-12-22.19:43:09.609 [main            ] INFO  HikariDataSource       - HikariPool-1 - Starting...
+26-12-22.19:43:10.023 [main            ] INFO  HikariDataSource       - HikariPool-1 - Start completed.
+26-12-22.19:43:10.155 [main            ] INFO  StrategyTest           - 测试结果：true
+26-12-22.19:43:10.276 [main            ] INFO  StrategyTest           - 测试结果：true
+26-12-22.19:43:10.352 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown initiated...
+26-12-22.19:43:10.372 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown completed.
+26-12-22.19:43:41.840 [main            ] INFO  StrategyTest           - Starting StrategyTest using Java 17.0.18 on DESKTOP-LKMDP0N with PID 41392 (started by HP in C:\Users\HP\Documents\Codex\2026-12-06\new-chat-2\big_market_practice\big-market-app)
+26-12-22.19:43:41.842 [main            ] INFO  StrategyTest           - The following 1 profile is active: "dev"
+26-12-22.19:43:43.087 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+26-12-22.19:43:43.093 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+26-12-22.19:43:43.159 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 37 ms. Found 0 Redis repository interfaces.
+26-12-22.19:43:45.154 [main            ] INFO  Version                - Redisson 3.23.4
+26-12-22.19:43:45.969 [redisson-netty-2-4] INFO  MasterPubSubConnectionPool - 1 connections initialized for 127.0.0.1/127.0.0.1:16379
+26-12-22.19:43:46.005 [redisson-netty-2-13] INFO  MasterConnectionPool   - 5 connections initialized for 127.0.0.1/127.0.0.1:16379
+26-12-22.19:43:49.230 [main            ] INFO  EndpointLinksResolver  - Exposing 1 endpoint(s) beneath base path '/actuator'
+26-12-22.19:43:49.353 [main            ] INFO  StrategyTest           - Started StrategyTest in 8.146 seconds (JVM running for 9.363)
+26-12-22.19:43:50.512 [main            ] INFO  HikariDataSource       - HikariPool-1 - Starting...
+26-12-22.19:43:50.969 [main            ] INFO  HikariDataSource       - HikariPool-1 - Start completed.
+26-12-22.19:43:51.081 [main            ] INFO  StrategyTest           - 测试结果：true
+26-12-22.19:43:51.094 [main            ] INFO  StrategyTest           - 测试结果：105 - 奖品ID值
+26-12-22.19:43:51.176 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown initiated...
+26-12-22.19:43:51.199 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown completed.
+26-12-22.19:54:12.954 [main            ] INFO  RaffleStrategyTest     - Starting RaffleStrategyTest using Java 17.0.18 on DESKTOP-LKMDP0N with PID 26560 (started by HP in C:\Users\HP\Documents\Codex\2026-12-06\new-chat-2\big_market_practice\big-market-app)
+26-12-22.19:54:12.956 [main            ] INFO  RaffleStrategyTest     - The following 1 profile is active: "dev"
+26-12-22.19:54:14.324 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+26-12-22.19:54:14.329 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+26-12-22.19:54:14.384 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 32 ms. Found 0 Redis repository interfaces.
+26-12-22.19:54:16.307 [main            ] INFO  Version                - Redisson 3.23.4
+26-12-22.19:54:17.126 [redisson-netty-2-5] INFO  MasterPubSubConnectionPool - 1 connections initialized for 127.0.0.1/127.0.0.1:16379
+26-12-22.19:54:17.162 [redisson-netty-2-13] INFO  MasterConnectionPool   - 5 connections initialized for 127.0.0.1/127.0.0.1:16379
+26-12-22.19:54:20.345 [main            ] INFO  EndpointLinksResolver  - Exposing 1 endpoint(s) beneath base path '/actuator'
+26-12-22.19:54:20.456 [main            ] INFO  RaffleStrategyTest     - Started RaffleStrategyTest in 8.144 seconds (JVM running for 9.353)
+26-12-22.19:54:21.518 [main            ] INFO  DefaultLogicChainFactory - 责任链组装完成
+26-12-22.19:54:21.521 [main            ] INFO  RuleWeightLogicChain   - 规则过滤-权重范围 userId:user001 strategyId:100001 ruleModel:rule_weight
+26-12-22.19:54:21.577 [main            ] INFO  HikariDataSource       - HikariPool-1 - Starting...
+26-12-22.19:54:21.803 [main            ] INFO  HikariDataSource       - HikariPool-1 - Start completed.
+26-12-22.19:54:21.857 [main            ] INFO  BlackListLogicChain    - 规则过滤-黑名单 userId:user001 strategyId:100001 ruleModel:rule_blacklist
+26-12-22.19:54:21.862 [main            ] INFO  BlackListLogicChain    - 用户user001已被黑名单过滤，返回不值钱奖品100
+26-12-22.19:54:22.071 [main            ] INFO  RaffleStrategyTest     - 请求参数：{"strategyId":100001,"userId":"user001"}
+26-12-22.19:54:22.076 [main            ] INFO  RaffleStrategyTest     - 测试结果：{"awardId":100}
+26-12-22.19:54:22.118 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown initiated...
+26-12-22.19:54:22.132 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown completed.
+26-12-22.19:55:50.516 [main            ] INFO  RaffleStrategyTest     - Starting RaffleStrategyTest using Java 17.0.18 on DESKTOP-LKMDP0N with PID 23476 (started by HP in C:\Users\HP\Documents\Codex\2026-12-06\new-chat-2\big_market_practice\big-market-app)
+26-12-22.19:55:50.517 [main            ] INFO  RaffleStrategyTest     - The following 1 profile is active: "dev"
+26-12-22.19:55:51.917 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+26-12-22.19:55:51.923 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+26-12-22.19:55:51.983 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 38 ms. Found 0 Redis repository interfaces.
+26-12-22.19:55:53.816 [main            ] INFO  Version                - Redisson 3.23.4
+26-12-22.19:55:54.559 [redisson-netty-2-4] INFO  MasterPubSubConnectionPool - 1 connections initialized for 127.0.0.1/127.0.0.1:16379
+26-12-22.19:55:54.595 [redisson-netty-2-13] INFO  MasterConnectionPool   - 5 connections initialized for 127.0.0.1/127.0.0.1:16379
+26-12-22.19:55:58.131 [main            ] INFO  EndpointLinksResolver  - Exposing 1 endpoint(s) beneath base path '/actuator'
+26-12-22.19:55:58.263 [main            ] INFO  RaffleStrategyTest     - Started RaffleStrategyTest in 8.391 seconds (JVM running for 9.629)
+26-12-22.19:55:59.246 [main            ] INFO  DefaultLogicChainFactory - 责任链组装完成
+26-12-22.19:55:59.251 [main            ] INFO  RuleWeightLogicChain   - 规则过滤-权重范围 userId:user001 strategyId:100001 ruleModel:rule_weight
+26-12-22.19:55:59.314 [main            ] INFO  HikariDataSource       - HikariPool-1 - Starting...
+26-12-22.19:55:59.556 [main            ] INFO  HikariDataSource       - HikariPool-1 - Start completed.
+26-12-22.19:55:59.613 [main            ] INFO  BlackListLogicChain    - 规则过滤-黑名单 userId:user001 strategyId:100001 ruleModel:rule_blacklist
+26-12-22.19:55:59.617 [main            ] INFO  BlackListLogicChain    - 用户user001已被黑名单过滤，返回不值钱奖品100
+26-12-22.19:55:59.838 [main            ] INFO  RaffleStrategyTest     - 请求参数：{"strategyId":100001,"userId":"user001"}
+26-12-22.19:55:59.842 [main            ] INFO  RaffleStrategyTest     - 测试结果：{"awardId":100}
+26-12-22.19:55:59.885 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown initiated...
+26-12-22.19:55:59.897 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown completed.
+26-12-22.19:58:18.351 [main            ] INFO  RaffleStrategyTest     - Starting RaffleStrategyTest using Java 17.0.18 on DESKTOP-LKMDP0N with PID 24388 (started by HP in C:\Users\HP\Documents\Codex\2026-12-06\new-chat-2\big_market_practice\big-market-app)
+26-12-22.19:58:18.353 [main            ] INFO  RaffleStrategyTest     - The following 1 profile is active: "dev"
+26-12-22.19:58:19.708 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+26-12-22.19:58:19.712 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+26-12-22.19:58:19.779 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 42 ms. Found 0 Redis repository interfaces.
+26-12-22.19:58:21.784 [main            ] INFO  Version                - Redisson 3.23.4
+26-12-22.19:58:22.548 [redisson-netty-2-4] INFO  MasterPubSubConnectionPool - 1 connections initialized for 127.0.0.1/127.0.0.1:16379
+26-12-22.19:58:22.576 [redisson-netty-2-13] INFO  MasterConnectionPool   - 5 connections initialized for 127.0.0.1/127.0.0.1:16379
+26-12-22.19:58:25.564 [main            ] INFO  EndpointLinksResolver  - Exposing 1 endpoint(s) beneath base path '/actuator'
+26-12-22.19:58:25.667 [main            ] INFO  RaffleStrategyTest     - Started RaffleStrategyTest in 7.973 seconds (JVM running for 9.3)
+26-12-22.19:58:26.592 [main            ] INFO  DefaultLogicChainFactory - 责任链组装完成
+26-12-22.19:58:26.594 [main            ] INFO  RuleWeightLogicChain   - 规则过滤-权重范围 userId:user001 strategyId:100001 ruleModel:rule_weight
+26-12-22.19:58:26.636 [main            ] INFO  HikariDataSource       - HikariPool-1 - Starting...
+26-12-22.19:58:26.898 [main            ] INFO  HikariDataSource       - HikariPool-1 - Start completed.
+26-12-22.19:58:26.953 [main            ] INFO  BlackListLogicChain    - 规则过滤-黑名单 userId:user001 strategyId:100001 ruleModel:rule_blacklist
+26-12-22.19:58:26.957 [main            ] INFO  BlackListLogicChain    - 用户user001已被黑名单过滤，返回不值钱奖品100
+26-12-22.19:58:27.162 [main            ] INFO  RaffleStrategyTest     - 请求参数：{"strategyId":100001,"userId":"user001"}
+26-12-22.19:58:27.168 [main            ] INFO  RaffleStrategyTest     - 测试结果：{"awardId":100}
+26-12-22.19:58:27.240 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown initiated...
+26-12-22.19:58:27.254 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown completed.
+26-12-22.19:58:49.258 [main            ] INFO  RaffleStrategyTest     - Starting RaffleStrategyTest using Java 17.0.18 on DESKTOP-LKMDP0N with PID 35976 (started by HP in C:\Users\HP\Documents\Codex\2026-12-06\new-chat-2\big_market_practice\big-market-app)
+26-12-22.19:58:49.261 [main            ] INFO  RaffleStrategyTest     - The following 1 profile is active: "dev"
+26-12-22.19:58:50.650 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+26-12-22.19:58:50.657 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+26-12-22.19:58:50.716 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 30 ms. Found 0 Redis repository interfaces.
+26-12-22.19:58:52.949 [main            ] INFO  Version                - Redisson 3.23.4
+26-12-22.19:58:53.730 [redisson-netty-2-4] INFO  MasterPubSubConnectionPool - 1 connections initialized for 127.0.0.1/127.0.0.1:16379
+26-12-22.19:58:53.762 [redisson-netty-2-13] INFO  MasterConnectionPool   - 5 connections initialized for 127.0.0.1/127.0.0.1:16379
+26-12-22.19:58:58.264 [main            ] INFO  EndpointLinksResolver  - Exposing 1 endpoint(s) beneath base path '/actuator'
+26-12-22.19:58:58.425 [main            ] INFO  RaffleStrategyTest     - Started RaffleStrategyTest in 9.899 seconds (JVM running for 11.879)
+26-12-22.20:01:11.951 [main            ] INFO  DefaultLogicChainFactory - 责任链组装完成
+26-12-22.20:01:11.954 [main            ] INFO  RuleWeightLogicChain   - 规则过滤-权重范围 userId:user001 strategyId:100001 ruleModel:rule_weight
+26-12-22.20:01:12.055 [main            ] INFO  HikariDataSource       - HikariPool-1 - Starting...
+26-12-22.20:01:16.178 [main            ] INFO  RaffleStrategyTest     - Starting RaffleStrategyTest using Java 17.0.18 on DESKTOP-LKMDP0N with PID 40152 (started by HP in C:\Users\HP\Documents\Codex\2026-12-06\new-chat-2\big_market_practice\big-market-app)
+26-12-22.20:01:16.180 [main            ] INFO  RaffleStrategyTest     - The following 1 profile is active: "dev"
+26-12-22.20:01:17.676 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+26-12-22.20:01:17.683 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+26-12-22.20:01:17.747 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 33 ms. Found 0 Redis repository interfaces.
+26-12-22.20:01:20.294 [main            ] INFO  Version                - Redisson 3.23.4
+26-12-22.20:01:21.225 [redisson-netty-2-4] INFO  MasterPubSubConnectionPool - 1 connections initialized for 127.0.0.1/127.0.0.1:16379
+26-12-22.20:01:21.256 [redisson-netty-2-13] INFO  MasterConnectionPool   - 5 connections initialized for 127.0.0.1/127.0.0.1:16379
+26-12-22.20:01:26.491 [main            ] INFO  EndpointLinksResolver  - Exposing 1 endpoint(s) beneath base path '/actuator'
+26-12-22.20:01:26.709 [main            ] INFO  RaffleStrategyTest     - Started RaffleStrategyTest in 11.283 seconds (JVM running for 12.736)
+26-12-22.20:08:08.249 [main            ] INFO  StrategyTest           - Starting StrategyTest using Java 17.0.18 on DESKTOP-LKMDP0N with PID 32424 (started by HP in C:\Users\HP\Documents\Codex\2026-12-06\new-chat-2\big_market_practice\big-market-app)
+26-12-22.20:08:08.252 [main            ] INFO  StrategyTest           - The following 1 profile is active: "dev"
+26-12-22.20:08:09.602 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+26-12-22.20:08:09.607 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+26-12-22.20:08:09.674 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 35 ms. Found 0 Redis repository interfaces.
+26-12-22.20:08:11.743 [main            ] INFO  Version                - Redisson 3.23.4
+26-12-22.20:08:12.519 [redisson-netty-2-4] INFO  MasterPubSubConnectionPool - 1 connections initialized for 127.0.0.1/127.0.0.1:16379
+26-12-22.20:08:12.556 [redisson-netty-2-13] INFO  MasterConnectionPool   - 5 connections initialized for 127.0.0.1/127.0.0.1:16379
+26-12-22.20:08:15.848 [main            ] INFO  EndpointLinksResolver  - Exposing 1 endpoint(s) beneath base path '/actuator'
+26-12-22.20:08:15.970 [main            ] INFO  StrategyTest           - Started StrategyTest in 8.483 seconds (JVM running for 9.74)
+26-12-22.20:08:16.834 [main            ] INFO  HikariDataSource       - HikariPool-1 - Starting...
+26-12-22.20:08:17.070 [main            ] INFO  HikariDataSource       - HikariPool-1 - Start completed.
+26-12-22.20:08:17.530 [main            ] INFO  StrategyTest           - 测试结果：true
+26-12-22.20:08:17.683 [main            ] INFO  StrategyTest           - 测试结果：true
+26-12-22.20:08:17.791 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown initiated...
+26-12-22.20:08:17.814 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown completed.
+26-12-22.20:10:08.638 [main            ] INFO  RaffleStrategyTest     - Starting RaffleStrategyTest using Java 17.0.18 on DESKTOP-LKMDP0N with PID 28412 (started by HP in C:\Users\HP\Documents\Codex\2026-12-06\new-chat-2\big_market_practice\big-market-app)
+26-12-22.20:10:08.641 [main            ] INFO  RaffleStrategyTest     - The following 1 profile is active: "dev"
+26-12-22.20:10:09.975 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+26-12-22.20:10:09.980 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+26-12-22.20:10:10.054 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 40 ms. Found 0 Redis repository interfaces.
+26-12-22.20:10:12.367 [main            ] INFO  Version                - Redisson 3.23.4
+26-12-22.20:10:13.017 [redisson-netty-2-4] INFO  MasterPubSubConnectionPool - 1 connections initialized for 127.0.0.1/127.0.0.1:16379
+26-12-22.20:10:13.045 [redisson-netty-2-13] INFO  MasterConnectionPool   - 5 connections initialized for 127.0.0.1/127.0.0.1:16379
+26-12-22.20:10:17.334 [main            ] INFO  EndpointLinksResolver  - Exposing 1 endpoint(s) beneath base path '/actuator'
+26-12-22.20:10:17.480 [main            ] INFO  RaffleStrategyTest     - Started RaffleStrategyTest in 9.617 seconds (JVM running for 11.113)
+26-12-22.20:10:58.912 [main            ] INFO  DefaultLogicChainFactory - 责任链组装完成
+26-12-22.20:10:58.914 [main            ] INFO  BlackListLogicChain    - 规则过滤-黑名单 userId:user001 strategyId:100001 ruleModel:rule_blacklist
+26-12-22.20:10:58.985 [main            ] INFO  HikariDataSource       - HikariPool-1 - Starting...
+26-12-22.20:10:59.207 [main            ] INFO  HikariDataSource       - HikariPool-1 - Start completed.
+26-12-22.20:10:59.259 [main            ] INFO  BlackListLogicChain    - 用户user001已被黑名单过滤，返回不值钱奖品100
+26-12-22.20:10:59.476 [main            ] INFO  RaffleStrategyTest     - 请求参数：{"strategyId":100001,"userId":"user001"}
+26-12-22.20:10:59.481 [main            ] INFO  RaffleStrategyTest     - 测试结果：{"awardId":100}
+26-12-22.20:10:59.530 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown initiated...
+26-12-22.20:10:59.547 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown completed.
+26-12-22.20:12:39.684 [main            ] INFO  RaffleStrategyTest     - Starting RaffleStrategyTest using Java 17.0.18 on DESKTOP-LKMDP0N with PID 39280 (started by HP in C:\Users\HP\Documents\Codex\2026-12-06\new-chat-2\big_market_practice\big-market-app)
+26-12-22.20:12:39.686 [main            ] INFO  RaffleStrategyTest     - The following 1 profile is active: "dev"
+26-12-22.20:12:40.966 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+26-12-22.20:12:40.971 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+26-12-22.20:12:41.028 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 30 ms. Found 0 Redis repository interfaces.
+26-12-22.20:12:42.990 [main            ] INFO  Version                - Redisson 3.23.4
+26-12-22.20:12:43.743 [redisson-netty-2-4] INFO  MasterPubSubConnectionPool - 1 connections initialized for 127.0.0.1/127.0.0.1:16379
+26-12-22.20:12:43.776 [redisson-netty-2-13] INFO  MasterConnectionPool   - 5 connections initialized for 127.0.0.1/127.0.0.1:16379
+26-12-22.20:12:46.931 [main            ] INFO  EndpointLinksResolver  - Exposing 1 endpoint(s) beneath base path '/actuator'
+26-12-22.20:12:47.037 [main            ] INFO  RaffleStrategyTest     - Started RaffleStrategyTest in 7.956 seconds (JVM running for 9.259)
+26-12-22.20:12:48.007 [main            ] INFO  DefaultLogicChainFactory - 责任链组装完成
+26-12-22.20:12:48.009 [main            ] INFO  BlackListLogicChain    - 规则过滤-黑名单 userId:user001 strategyId:100001 ruleModel:rule_blacklist
+26-12-22.20:12:48.070 [main            ] INFO  HikariDataSource       - HikariPool-1 - Starting...
+26-12-22.20:12:48.396 [main            ] INFO  HikariDataSource       - HikariPool-1 - Start completed.
+26-12-22.20:12:48.452 [main            ] INFO  BlackListLogicChain    - 用户user001已被黑名单过滤，返回不值钱奖品100
+26-12-22.20:12:48.657 [main            ] INFO  RaffleStrategyTest     - 请求参数：{"strategyId":100001,"userId":"user001"}
+26-12-22.20:12:48.662 [main            ] INFO  RaffleStrategyTest     - 测试结果：{"awardId":100}
+26-12-22.20:12:48.703 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown initiated...
+26-12-22.20:12:48.713 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown completed.
+26-12-22.20:13:21.191 [main            ] INFO  RaffleStrategyTest     - Starting RaffleStrategyTest using Java 17.0.18 on DESKTOP-LKMDP0N with PID 31160 (started by HP in C:\Users\HP\Documents\Codex\2026-12-06\new-chat-2\big_market_practice\big-market-app)
+26-12-22.20:13:21.193 [main            ] INFO  RaffleStrategyTest     - The following 1 profile is active: "dev"
+26-12-22.20:13:22.572 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+26-12-22.20:13:22.577 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+26-12-22.20:13:22.641 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 35 ms. Found 0 Redis repository interfaces.
+26-12-22.20:13:24.485 [main            ] INFO  Version                - Redisson 3.23.4
+26-12-22.20:13:25.272 [redisson-netty-2-4] INFO  MasterPubSubConnectionPool - 1 connections initialized for 127.0.0.1/127.0.0.1:16379
+26-12-22.20:13:25.303 [redisson-netty-2-13] INFO  MasterConnectionPool   - 5 connections initialized for 127.0.0.1/127.0.0.1:16379
+26-12-22.20:13:28.901 [main            ] INFO  EndpointLinksResolver  - Exposing 1 endpoint(s) beneath base path '/actuator'
+26-12-22.20:13:29.022 [main            ] INFO  RaffleStrategyTest     - Started RaffleStrategyTest in 8.466 seconds (JVM running for 9.616)
+26-12-22.20:13:30.136 [main            ] INFO  DefaultLogicChainFactory - 责任链组装完成
+26-12-22.20:13:30.139 [main            ] INFO  BlackListLogicChain    - 规则过滤-黑名单 userId:user004 strategyId:100001 ruleModel:rule_blacklist
+26-12-22.20:13:30.198 [main            ] INFO  HikariDataSource       - HikariPool-1 - Starting...
+26-12-22.20:13:30.447 [main            ] INFO  HikariDataSource       - HikariPool-1 - Start completed.
+26-12-22.20:13:30.496 [main            ] INFO  RuleWeightLogicChain   - 规则过滤-权重范围 userId:user004 strategyId:100001 ruleModel:rule_weight
+26-12-22.20:13:30.521 [main            ] INFO  RuleWeightLogicChain   - 用户已积攒积分5600,对应区奖池5000:102,103,104,105,106,107抽奖，抽中奖品awardId102
+26-12-22.20:13:30.730 [main            ] INFO  RaffleStrategyTest     - 请求参数：{"strategyId":100001,"userId":"user004"}
+26-12-22.20:13:30.734 [main            ] INFO  RaffleStrategyTest     - 测试结果：{"awardId":102}
+26-12-22.20:13:30.775 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown initiated...
+26-12-22.20:13:30.785 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown completed.
+26-12-22.20:16:19.282 [main            ] INFO  StrategyTest           - Starting StrategyTest using Java 17.0.18 on DESKTOP-LKMDP0N with PID 10176 (started by HP in C:\Users\HP\Documents\Codex\2026-12-06\new-chat-2\big_market_practice\big-market-app)
+26-12-22.20:16:19.283 [main            ] INFO  StrategyTest           - The following 1 profile is active: "dev"
+26-12-22.20:16:20.610 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+26-12-22.20:16:20.615 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+26-12-22.20:16:20.674 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 28 ms. Found 0 Redis repository interfaces.
+26-12-22.20:16:22.623 [main            ] INFO  Version                - Redisson 3.23.4
+26-12-22.20:16:23.452 [redisson-netty-2-4] INFO  MasterPubSubConnectionPool - 1 connections initialized for 127.0.0.1/127.0.0.1:16379
+26-12-22.20:16:23.483 [redisson-netty-2-13] INFO  MasterConnectionPool   - 5 connections initialized for 127.0.0.1/127.0.0.1:16379
+26-12-22.20:16:26.606 [main            ] INFO  EndpointLinksResolver  - Exposing 1 endpoint(s) beneath base path '/actuator'
+26-12-22.20:16:26.724 [main            ] INFO  StrategyTest           - Started StrategyTest in 8.065 seconds (JVM running for 9.377)
+26-12-22.20:16:27.535 [main            ] INFO  HikariDataSource       - HikariPool-1 - Starting...
+26-12-22.20:16:27.812 [main            ] INFO  HikariDataSource       - HikariPool-1 - Start completed.
+26-12-22.20:16:27.967 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown initiated...
+26-12-22.20:16:27.983 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown completed.
+26-12-22.20:20:09.991 [main            ] INFO  StrategyTest           - Starting StrategyTest using Java 17.0.18 on DESKTOP-LKMDP0N with PID 32444 (started by HP in C:\Users\HP\Documents\Codex\2026-12-06\new-chat-2\big_market_practice\big-market-app)
+26-12-22.20:20:09.993 [main            ] INFO  StrategyTest           - The following 1 profile is active: "dev"
+26-12-22.20:20:11.349 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+26-12-22.20:20:11.355 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+26-12-22.20:20:11.421 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 38 ms. Found 0 Redis repository interfaces.
+26-12-22.20:20:13.665 [main            ] INFO  Version                - Redisson 3.23.4
+26-12-22.20:20:14.386 [redisson-netty-2-4] INFO  MasterPubSubConnectionPool - 1 connections initialized for 127.0.0.1/127.0.0.1:16379
+26-12-22.20:20:14.418 [redisson-netty-2-13] INFO  MasterConnectionPool   - 5 connections initialized for 127.0.0.1/127.0.0.1:16379
+26-12-22.20:20:18.060 [main            ] INFO  EndpointLinksResolver  - Exposing 1 endpoint(s) beneath base path '/actuator'
+26-12-22.20:20:18.207 [main            ] INFO  StrategyTest           - Started StrategyTest in 8.848 seconds (JVM running for 10.234)
+26-12-22.20:20:19.333 [main            ] INFO  HikariDataSource       - HikariPool-1 - Starting...
+26-12-22.20:20:19.566 [main            ] INFO  HikariDataSource       - HikariPool-1 - Start completed.
+26-12-22.20:20:19.738 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown initiated...
+26-12-22.20:20:19.754 [SpringApplicationShutdownHook] INFO  HikariDataSource       - HikariPool-1 - Shutdown completed.
+26-12-22.20:23:58.019 [main            ] INFO  StrategyTest           - Starting StrategyTest using Java 17.0.18 on DESKTOP-LKMDP0N with PID 37600 (started by HP in C:\Users\HP\Documents\Codex\2026-12-06\new-chat-2\big_market_practice\big-market-app)
+26-12-22.20:23:58.022 [main            ] INFO  StrategyTest           - The following 1 profile is active: "dev"
+26-12-22.20:23:59.436 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+26-12-22.20:23:59.441 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+26-12-22.20:23:59.519 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 51 ms. Found 0 Redis repository interfaces.
+26-12-22.20:24:01.840 [main            ] INFO  Version                - Redisson 3.23.4
+26-12-22.20:24:02.665 [redisson-netty-2-4] INFO  MasterPubSubConnectionPool - 1 connections initialized for 127.0.0.1/127.0.0.1:16379
+26-12-22.20:24:02.698 [redisson-netty-2-13] INFO  MasterConnectionPool   - 5 connections initialized for 127.0.0.1/127.0.0.1:16379
+26-12-22.20:24:06.355 [main            ] INFO  EndpointLinksResolver  - Exposing 1 endpoint(s) beneath base path '/actuator'
+26-12-22.20:24:06.522 [main            ] INFO  StrategyTest           - Started StrategyTest in 9.158 seconds (JVM running for 10.424)
+26-12-22.20:24:07.606 [main            ] INFO  StrategyTest           - 测试结果：true
+26-12-22.20:24:07.616 [main            ] INFO  StrategyTest           - 测试结果：true
+26-12-22.20:25:43.405 [main            ] INFO  RaffleStrategyTest     - Starting RaffleStrategyTest using Java 17.0.18 on DESKTOP-LKMDP0N with PID 36212 (started by HP in C:\Users\HP\Documents\Codex\2026-12-06\new-chat-2\big_market_practice\big-market-app)
+26-12-22.20:25:43.406 [main            ] INFO  RaffleStrategyTest     - The following 1 profile is active: "dev"
+26-12-22.20:25:44.711 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+26-12-22.20:25:44.716 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+26-12-22.20:25:44.785 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 36 ms. Found 0 Redis repository interfaces.
+26-12-22.20:25:46.703 [main            ] INFO  Version                - Redisson 3.23.4
+26-12-22.20:25:47.462 [redisson-netty-2-4] INFO  MasterPubSubConnectionPool - 1 connections initialized for 127.0.0.1/127.0.0.1:16379
+26-12-22.20:25:47.495 [redisson-netty-2-13] INFO  MasterConnectionPool   - 5 connections initialized for 127.0.0.1/127.0.0.1:16379
+26-12-22.20:25:50.955 [main            ] INFO  EndpointLinksResolver  - Exposing 1 endpoint(s) beneath base path '/actuator'
+26-12-22.20:25:51.060 [main            ] INFO  RaffleStrategyTest     - Started RaffleStrategyTest in 8.282 seconds (JVM running for 9.445)
+26-12-22.20:25:51.927 [main            ] INFO  DefaultLogicChainFactory - strategy100000没有配置的规则，走默认抽奖，只装配DefaultLogicChain
+26-12-22.20:25:51.978 [main            ] INFO  DefaultLogicChain      - 执行默认抽奖，抽中奖品ID 101
+26-12-22.20:25:52.160 [main            ] INFO  RaffleStrategyTest     - 请求参数：{"strategyId":100000,"userId":"user004"}
+26-12-22.20:25:52.165 [main            ] INFO  RaffleStrategyTest     - 测试结果：{"awardId":101}
