@@ -34,8 +34,9 @@ public class StrategyTest {
      * 策略ID；100001L、100002L 装配的时候创建策略表写入到 Redis Map 中
      */
     @Before
+    @Test
     public void test_strategyArmory() {
-        boolean success = strategyArmory.assembleLotteryStrategy(100001L);
+        boolean success = strategyArmory.assembleLotteryStrategy(100000L);
         log.info("测试结果：{}", success);
     }
 

@@ -1,5 +1,6 @@
 package cn.bugstack.domain.strategy.model.entity;
 
+import lombok.Builder;
 import lombok.Data;
 
 /**
@@ -8,6 +9,7 @@ import lombok.Data;
  * @create 2024-01-06 09:56
  */
 @Data
+@Builder
 public class RuleMatterEntity {
 
     /** 用户ID */

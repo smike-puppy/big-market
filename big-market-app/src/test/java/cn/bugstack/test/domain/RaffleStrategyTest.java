@@ -37,9 +37,9 @@ public class RaffleStrategyTest {
     }
 
     @Test
-    public void test_performRaffle() {
+    public void test_performRaffle_blacklist() {
         RaffleFactorEntity raffleFactorEntity = RaffleFactorEntity.builder()
-                .userId("xiaofuge")
+                .userId("user001")
                 .strategyId(100001L)
                 .build();
 
@@ -50,10 +50,22 @@ public class RaffleStrategyTest {
     }
 
     @Test
-    public void test_performRaffle_blacklist() {
+    public void test_performRaffle_ruleweight() {
         RaffleFactorEntity raffleFactorEntity = RaffleFactorEntity.builder()
-                .userId("user003")  // 黑名单用户 user001,user002,user003
+                .userId("user004")  // 黑名单用户 user001,user002,user003
                 .strategyId(100001L)
+                .build();
+
+        RaffleAwardEntity raffleAwardEntity = raffleStrategy.performRaffle(raffleFactorEntity);
+
+        log.info("请求参数：{}", JSON.toJSONString(raffleFactorEntity));
+        log.info("测试结果：{}", JSON.toJSONString(raffleAwardEntity));
+    }
+    @Test
+    public void test_performRaffle_default() {
+        RaffleFactorEntity raffleFactorEntity = RaffleFactorEntity.builder()
+                .userId("user004")  // 黑名单用户 user001,user002,user003
+                .strategyId(100000L)
                 .build();
 
         RaffleAwardEntity raffleAwardEntity = raffleStrategy.performRaffle(raffleFactorEntity);

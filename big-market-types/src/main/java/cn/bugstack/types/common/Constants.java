@@ -13,4 +13,8 @@ public class Constants {
         public static String STRATEGY_RATE_RANGE_KEY = "big_market_practice_strategy_rate_range_key_";
     }
 
+    public static final String RULE_BLACKLIST = "rule_blacklist";
+    public static final String RULE_WEIGHT = "rule_weight";
+    public static final String RULE_DEFAULT = "rule_default";
+
 }
